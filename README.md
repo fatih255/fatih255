@@ -17,11 +17,11 @@ I'm open to full-stack roles, remote or hybrid in Ankara.
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Why I Built tabcrew: A Claude Code Skill for Browser Chats](https://fatihinci.com/blog/claude-code-skill-browser-ai-chats/)
 - [socks5 vs socks5h vs HTTP Proxy: Who Resolves DNS](https://fatihinci.com/blog/socks5-vs-socks5h-vs-http-proxy/)
 - [TypeSafe Jev Benchmark: Small-LLM Accuracy, Much Faster](https://fatihinci.com/blog/typesafe-jev-benchmark/)
 - [What Is WebMCP? Giving AI Agents Tools From Your Page](https://fatihinci.com/blog/what-is-webmcp/)
 - [When Claude Prompt Caching Stops Paying on Low Traffic](https://fatihinci.com/blog/prompt-caching-low-traffic/)
-- [Terraform for a Cloudflare Pages Site: What It Manages](https://fatihinci.com/blog/terraform-cloudflare-pages-site/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [fatihinci.com](https://fatihinci.com).
