@@ -17,11 +17,11 @@ I'm open to full-stack roles, remote or hybrid in Ankara.
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Is Bun or Deno Slow to Start on AWS Lambda in 2027?](https://fatihinci.com/blog/bun-or-deno-slow-start-aws-lambda/)
 - [Which Language Is Fastest and Cheapest on AWS Lambda?](https://fatihinci.com/blog/fastest-cheapest-language-aws-lambda/)
 - [Which 6 Docs Should You Write Before an LLM Builds Your App?](https://fatihinci.com/blog/project-docs-for-llm-coding/)
 - [What Is an Idempotency Key, and Why Do APIs Need It?](https://fatihinci.com/blog/what-is-an-idempotency-key/)
 - [How Do You Switch Claude Code Accounts Without Logging Out?](https://fatihinci.com/blog/claude-code-multiple-accounts/)
-- [How to Make Claude Code Chat With ChatGPT in Your Browser](https://fatihinci.com/blog/claude-code-skill-browser-ai-chats/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [fatihinci.com](https://fatihinci.com).
