@@ -1,6 +1,8 @@
 # Fatih İnci
 
-Full Stack Software Engineer. I build web applications from the frontend to the APIs and data behind them.
+I'm a Full Stack Software Engineer at [SEOmator](https://seomator.com/team/fatih-inci). I build web applications from the frontend to the APIs and data behind them.
+
+Since December 2026 I've been at SEOmator, which builds an AI SEO Manager for B2B SaaS companies.
 
 I started in 2019 at Fikirhouse, a digital marketing agency, where I built nearly 50 client websites with WordPress, PHP and Laravel. After that I did freelance full-stack projects with React and Next.js.
 
@@ -11,8 +13,6 @@ I also took part in the move from .NET to GraphQL and the OpenSearch to ClickHou
 I mostly work with TypeScript, React, Next.js, Preact, Node.js, GraphQL, ClickHouse, AWS and Cloudflare. Lately I've been working a lot with LLM integrations, Claude Code and n8n.
 
 The Popupsmart code lives in private repositories. The pinned repos below are small, from-scratch versions of the same patterns, each with tests and screenshots. My [experience page](https://fatihinci.com/experience/) goes through each project: the problem, what I worked on and what I'd do differently.
-
-I'm open to full-stack roles, remote or hybrid in Ankara.
 
 ## Recent writing
 
