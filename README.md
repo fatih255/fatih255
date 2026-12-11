@@ -1,6 +1,6 @@
 # Fatih İnci
 
-I'm a Full Stack Software Engineer at [SEOmator](https://seomator.com/team/fatih-inci). I build web applications from the frontend to the APIs and data behind them.
+I'm a Full Stack Software Engineer at SEOmator. I build web applications from the frontend to the APIs and data behind them.
 
 Since December 2026 I've been at SEOmator, which builds an AI SEO Manager for B2B SaaS companies.
 
